@@ -1,0 +1,576 @@
+{
+  "period": [
+    "2026-09-01",
+    "2026-11-30"
+  ],
+  "kpis": {
+    "orders": 12124,
+    "delivered": 11563,
+    "cancelled": 561,
+    "avg_delivery_min": 39.45060970336418,
+    "on_time_rate": 0.7349303813889129,
+    "address_delay_share": 0.06961861108708813,
+    "repeat_customer_rate": 0.7673741156887224,
+    "courier_utilization": 0.8580439299495399,
+    "courier_hours": 13476,
+    "revenue_kzt": 74188450,
+    "avg_rating": 4.127833645815579,
+    "cancellation_rate": 0.04627185747278126
+  },
+  "orders_per_day": 133.23076923076923,
+  "courier_hours_per_day": 148.0879120879121,
+  "table_counts": {
+    "zones": 8,
+    "customers": 2448,
+    "customer_addresses": 2931,
+    "partners": 30,
+    "couriers": 58,
+    "courier_shifts": 1716,
+    "orders": 12127,
+    "order_items": 32919,
+    "deliveries": 11581,
+    "reviews": 5867
+  },
+  "queries": {
+    "Q1": {
+      "title": "Average delivery time by zone and day part",
+      "question": "In which zones and at what time of day is delivery slowest?",
+      "rows": [
+        {
+          "zone": "Nauryzbay",
+          "day_part": "lunch peak",
+          "delivered_orders": 158,
+          "avg_delivery_min": 46.7
+        },
+        {
+          "zone": "Turksib",
+          "day_part": "evening peak",
+          "delivered_orders": 282,
+          "avg_delivery_min": 45.2
+        },
+        {
+          "zone": "Turksib",
+          "day_part": "lunch peak",
+          "delivered_orders": 162,
+          "avg_delivery_min": 45.0
+        },
+        {
+          "zone": "Nauryzbay",
+          "day_part": "evening peak",
+          "delivered_orders": 279,
+          "avg_delivery_min": 44.5
+        },
+        {
+          "zone": "Alatau",
+          "day_part": "lunch peak",
+          "delivered_orders": 293,
+          "avg_delivery_min": 43.7
+        },
+        {
+          "zone": "Medeu",
+          "day_part": "lunch peak",
+          "delivered_orders": 360,
+          "avg_delivery_min": 43.2
+        },
+        {
+          "zone": "Alatau",
+          "day_part": "evening peak",
+          "delivered_orders": 478,
+          "avg_delivery_min": 42.8
+        },
+        {
+          "zone": "Auezov",
+          "day_part": "lunch peak",
+          "delivered_orders": 370,
+          "avg_delivery_min": 41.8
+        }
+      ]
+    },
+    "Q2": {
+      "title": "Late deliveries by reason",
+      "question": "What are the main reasons for late deliveries, and how big is the address problem?",
+      "rows": [
+        {
+          "delay_reason": "courier_shortage",
+          "late_orders": 983,
+          "pct_of_late": 32.1,
+          "pct_of_all_delivered": 8.5
+        },
+        {
+          "delay_reason": "address_issue",
+          "late_orders": 805,
+          "pct_of_late": 26.3,
+          "pct_of_all_delivered": 7.0
+        },
+        {
+          "delay_reason": "restaurant_delay",
+          "late_orders": 789,
+          "pct_of_late": 25.7,
+          "pct_of_all_delivered": 6.8
+        },
+        {
+          "delay_reason": "traffic",
+          "late_orders": 488,
+          "pct_of_late": 15.9,
+          "pct_of_all_delivered": 4.2
+        }
+      ]
+    },
+    "Q3": {
+      "title": "Address problems by zone and order channel",
+      "question": "Where should we make a map pin and address details mandatory first?",
+      "rows": [
+        {
+          "zone": "Nauryzbay",
+          "area_type": "private_sector",
+          "pct_address_issue": 14.7,
+          "pct_issue_phone": 18.5,
+          "pct_issue_app": 12.3
+        },
+        {
+          "zone": "Turksib",
+          "area_type": "private_sector",
+          "pct_address_issue": 12.0,
+          "pct_issue_phone": 18.9,
+          "pct_issue_app": 9.3
+        },
+        {
+          "zone": "Alatau",
+          "area_type": "new_residential",
+          "pct_address_issue": 11.9,
+          "pct_issue_phone": 18.1,
+          "pct_issue_app": 10.1
+        },
+        {
+          "zone": "Medeu",
+          "area_type": "mixed",
+          "pct_address_issue": 6.4,
+          "pct_issue_phone": 9.2,
+          "pct_issue_app": 5.2
+        },
+        {
+          "zone": "Zhetysu",
+          "area_type": "mixed",
+          "pct_address_issue": 5.7,
+          "pct_issue_phone": 8.2,
+          "pct_issue_app": 5.3
+        },
+        {
+          "zone": "Auezov",
+          "area_type": "mixed",
+          "pct_address_issue": 5.6,
+          "pct_issue_phone": 7.1,
+          "pct_issue_app": 5.3
+        },
+        {
+          "zone": "Bostandyk",
+          "area_type": "mixed",
+          "pct_address_issue": 4.4,
+          "pct_issue_phone": 6.2,
+          "pct_issue_app": 3.5
+        },
+        {
+          "zone": "Almaly",
+          "area_type": "central",
+          "pct_address_issue": 3.9,
+          "pct_issue_phone": 5.0,
+          "pct_issue_app": 3.3
+        }
+      ]
+    },
+    "Q4": {
+      "title": "Late rate by partner (restaurant delay)",
+      "question": "Which partners make our deliveries late, so we can review terms with them?",
+      "rows": [
+        {
+          "partner": "Kazy Karta Grill",
+          "avg_prep_min": 30,
+          "delivered_orders": 399,
+          "late_pct": 66.2,
+          "restaurant_delay_pct": 45.4
+        },
+        {
+          "partner": "Shashlyk Bar Arman",
+          "avg_prep_min": 28,
+          "delivered_orders": 395,
+          "late_pct": 63.0,
+          "restaurant_delay_pct": 37.5
+        },
+        {
+          "partner": "Sushi Tau",
+          "avg_prep_min": 25,
+          "delivered_orders": 388,
+          "late_pct": 47.2,
+          "restaurant_delay_pct": 23.7
+        },
+        {
+          "partner": "Manti Master",
+          "avg_prep_min": 24,
+          "delivered_orders": 472,
+          "late_pct": 45.8,
+          "restaurant_delay_pct": 19.7
+        },
+        {
+          "partner": "Tokyo Box",
+          "avg_prep_min": 23,
+          "delivered_orders": 521,
+          "late_pct": 37.6,
+          "restaurant_delay_pct": 14.0
+        },
+        {
+          "partner": "Pizza Tau",
+          "avg_prep_min": 22,
+          "delivered_orders": 366,
+          "late_pct": 44.5,
+          "restaurant_delay_pct": 13.4
+        },
+        {
+          "partner": "Dastarkhan Kitchen",
+          "avg_prep_min": 22,
+          "delivered_orders": 462,
+          "late_pct": 32.5,
+          "restaurant_delay_pct": 10.0
+        },
+        {
+          "partner": "Napoli Corner",
+          "avg_prep_min": 21,
+          "delivered_orders": 493,
+          "late_pct": 36.9,
+          "restaurant_delay_pct": 9.3
+        }
+      ]
+    },
+    "Q5": {
+      "title": "Repeat customers and the effect of a late first order",
+      "question": "Do customers come back less often after a late first delivery?",
+      "rows": [
+        {
+          "first_experience": "first order on time",
+          "customers": 1738,
+          "repeat_rate_pct": 80.5,
+          "avg_orders_per_customer": 5.27
+        },
+        {
+          "first_experience": "first order late",
+          "customers": 665,
+          "repeat_rate_pct": 66.9,
+          "avg_orders_per_customer": 3.61
+        }
+      ]
+    },
+    "Q6": {
+      "title": "Courier workload (fairness and utilization)",
+      "question": "Is work shared fairly between couriers, and how many orders per hour do they really do?",
+      "rows": [
+        {
+          "vehicle_type": "bike",
+          "couriers": 28,
+          "shift_hours": 6310,
+          "delivered": 5744,
+          "orders_per_hour": 0.91,
+          "min_orders_per_hour": 0.67,
+          "max_orders_per_hour": 1.2,
+          "min_orders_per_courier": 87,
+          "max_orders_per_courier": 431
+        },
+        {
+          "vehicle_type": "foot",
+          "couriers": 14,
+          "shift_hours": 3454,
+          "delivered": 2983,
+          "orders_per_hour": 0.86,
+          "min_orders_per_hour": 0.64,
+          "max_orders_per_hour": 1.07,
+          "min_orders_per_courier": 88,
+          "max_orders_per_courier": 640
+        },
+        {
+          "vehicle_type": "car",
+          "couriers": 16,
+          "shift_hours": 3712,
+          "delivered": 2836,
+          "orders_per_hour": 0.76,
+          "min_orders_per_hour": 0.59,
+          "max_orders_per_hour": 0.91,
+          "min_orders_per_courier": 60,
+          "max_orders_per_courier": 330
+        }
+      ]
+    },
+    "Q7": {
+      "title": "Revenue by channel and zone",
+      "question": "Which channels and zones bring the most revenue (basket + delivery fee)?",
+      "rows": [
+        {
+          "channel": "app",
+          "zone": "Bostandyk",
+          "delivered_orders": 1264,
+          "revenue_kzt": 7801320,
+          "avg_check_kzt": 6172.0
+        },
+        {
+          "channel": "app",
+          "zone": "Almaly",
+          "delivered_orders": 1112,
+          "revenue_kzt": 6692240,
+          "avg_check_kzt": 6018.0
+        },
+        {
+          "channel": "app",
+          "zone": "Auezov",
+          "delivered_orders": 981,
+          "revenue_kzt": 6375800,
+          "avg_check_kzt": 6499.0
+        },
+        {
+          "channel": "app",
+          "zone": "Alatau",
+          "delivered_orders": 796,
+          "revenue_kzt": 5463850,
+          "avg_check_kzt": 6864.0
+        },
+        {
+          "channel": "app",
+          "zone": "Medeu",
+          "delivered_orders": 697,
+          "revenue_kzt": 4439330,
+          "avg_check_kzt": 6369.0
+        },
+        {
+          "channel": "phone",
+          "zone": "Bostandyk",
+          "delivered_orders": 594,
+          "revenue_kzt": 3697740,
+          "avg_check_kzt": 6225.0
+        },
+        {
+          "channel": "app",
+          "zone": "Zhetysu",
+          "delivered_orders": 587,
+          "revenue_kzt": 3570190,
+          "avg_check_kzt": 6082.0
+        },
+        {
+          "channel": "phone",
+          "zone": "Almaly",
+          "delivered_orders": 535,
+          "revenue_kzt": 3399770,
+          "avg_check_kzt": 6355.0
+        }
+      ]
+    },
+    "Q8": {
+      "title": "Cancellations by reason and hour",
+      "question": "Why and when do customers cancel orders?",
+      "rows": [
+        {
+          "cancel_reason": "long_wait",
+          "cancelled_orders": 256,
+          "pct_of_closed_orders": 2.11,
+          "in_peak_hours": 173
+        },
+        {
+          "cancel_reason": "customer_changed_mind",
+          "cancelled_orders": 177,
+          "pct_of_closed_orders": 1.46,
+          "in_peak_hours": 92
+        },
+        {
+          "cancel_reason": "partner_closed",
+          "cancelled_orders": 110,
+          "pct_of_closed_orders": 0.91,
+          "in_peak_hours": 59
+        },
+        {
+          "cancel_reason": "address_not_found",
+          "cancelled_orders": 18,
+          "pct_of_closed_orders": 0.15,
+          "in_peak_hours": 11
+        }
+      ]
+    },
+    "Q9": {
+      "title": "Effect of lateness and address problems on rating",
+      "question": "How much do late deliveries and address problems hurt customer ratings?",
+      "rows": [
+        {
+          "delivery_result": "on time",
+          "reviews": 4304,
+          "avg_rating": 4.52,
+          "pct_low_ratings": 3.0
+        },
+        {
+          "delivery_result": "late - other reason",
+          "reviews": 1170,
+          "avg_rating": 3.08,
+          "pct_low_ratings": 32.3
+        },
+        {
+          "delivery_result": "late - address issue",
+          "reviews": 393,
+          "avg_rating": 2.96,
+          "pct_low_ratings": 36.6
+        }
+      ]
+    },
+    "Q10": {
+      "title": "Orders by hour of day and weekday (input for shift planning)",
+      "question": "How many couriers do we need in each hour? (demand pattern for the forecast)",
+      "rows": [
+        {
+          "hour": 9,
+          "avg_orders_weekday": 3.6,
+          "avg_orders_weekend": 4.6,
+          "couriers_needed_at_3_per_hour": 1.3
+        },
+        {
+          "hour": 10,
+          "avg_orders_weekday": 4.4,
+          "avg_orders_weekend": 5.2,
+          "couriers_needed_at_3_per_hour": 1.6
+        },
+        {
+          "hour": 11,
+          "avg_orders_weekday": 7.3,
+          "avg_orders_weekend": 7.5,
+          "couriers_needed_at_3_per_hour": 2.5
+        },
+        {
+          "hour": 12,
+          "avg_orders_weekday": 14.8,
+          "avg_orders_weekend": 18.0,
+          "couriers_needed_at_3_per_hour": 5.2
+        },
+        {
+          "hour": 13,
+          "avg_orders_weekday": 14.2,
+          "avg_orders_weekend": 17.1,
+          "couriers_needed_at_3_per_hour": 5.0
+        },
+        {
+          "hour": 14,
+          "avg_orders_weekday": 9.0,
+          "avg_orders_weekend": 11.3,
+          "couriers_needed_at_3_per_hour": 3.2
+        },
+        {
+          "hour": 15,
+          "avg_orders_weekday": 5.6,
+          "avg_orders_weekend": 6.6,
+          "couriers_needed_at_3_per_hour": 2.0
+        },
+        {
+          "hour": 16,
+          "avg_orders_weekday": 6.1,
+          "avg_orders_weekend": 6.8,
+          "couriers_needed_at_3_per_hour": 2.1
+        }
+      ]
+    }
+  },
+  "forecast": {
+    "metrics": [
+      {
+        "method": "Baseline (4-week seasonal average)",
+        "MAE zone-hour (orders)": 0.97,
+        "MAE city-hour (orders)": 2.92,
+        "MAPE city-hour, all hours (%)": 42.53,
+        "MAPE city-hour, peak hours (%)": 33.75,
+        "Under-staffed zone-hours (%)": 6.59
+      },
+      {
+        "method": "Gradient Boosting model",
+        "MAE zone-hour (orders)": 0.89,
+        "MAE city-hour (orders)": 2.82,
+        "MAPE city-hour, all hours (%)": 43.56,
+        "MAPE city-hour, peak hours (%)": 31.88,
+        "Under-staffed zone-hours (%)": 5.06
+      }
+    ],
+    "train_period": [
+      "2026-09-01",
+      "2026-11-09"
+    ],
+    "test_period": [
+      "2026-11-10",
+      "2026-11-30"
+    ],
+    "train_rows": 7840,
+    "test_rows": 2352
+  },
+  "business_case": {
+    "one_time": [
+      [
+        "Development: 2 developers x 4.5 months",
+        7200000.0
+      ],
+      [
+        "Business analyst / project manager (half time)",
+        1575000.0
+      ],
+      [
+        "UX design (customer and courier apps)",
+        800000
+      ],
+      [
+        "Training of dispatchers and couriers",
+        400000
+      ],
+      [
+        "Reserve (10%)",
+        997500.0
+      ]
+    ],
+    "one_time_total": 10972500.0,
+    "yearly": [
+      [
+        "Cloud hosting in Kazakhstan",
+        720000
+      ],
+      [
+        "Maps / geocoding API (2GIS) [VERIFY price]",
+        600000
+      ],
+      [
+        "SMS and WhatsApp Business messages",
+        1200000
+      ],
+      [
+        "Support and small changes (15% of development)",
+        1080000.0
+      ]
+    ],
+    "yearly_cost": 3600000.0,
+    "benefits": [
+      [
+        "Fewer address problems (-60% of address delays, 15 courier-min each)",
+        891918.8359422295,
+        "address check at checkout"
+      ],
+      [
+        "Better shift planning (-10% courier-hours at the same service level)",
+        9729375.824175825,
+        "AI forecast + approved plan"
+      ],
+      [
+        "More repeat orders (+5% orders from fewer late deliveries)",
+        2135250.0,
+        "on-time delivery, tracking"
+      ],
+      [
+        "Less dispatcher work (no 3rd dispatcher needed when orders grow: 0.5 FTE)",
+        2100000.0,
+        "auto-recommendation, fewer calls"
+      ],
+      [
+        "Fewer cancellations for long waiting (half of 'long_wait')",
+        448402.5,
+        "faster dispatch"
+      ]
+    ],
+    "yearly_benefit": 15304947.160118055,
+    "net_yearly": 11704947.160118055,
+    "payback_months": 11.249089654042658,
+    "roi_3y": 2.200258963805346
+  }
+}
