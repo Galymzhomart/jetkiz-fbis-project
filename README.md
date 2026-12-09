@@ -1,7 +1,9 @@
 # Jetkiz Delivery – Information System Prototype
 
 Endterm group project, course **Information Systems in Business (FBIS)**, KBTU, Almaty.
-Instructor: Saimasaeva Sholpan. Task text: `Endterm.docx`.
+Instructor: Saimasaeva Sholpan.
+
+Team: Nuraslanbek Yessentur (team lead), Adiz Ashirbekov, Alikhan Murat, Galymzhomart Bekmuratov, Didar Bakir.
 
 **Jetkiz Delivery** is a fictional name for a representative composite food and grocery delivery service in Almaty
 (~30 partners, 58 couriers, 2 dispatchers). Today orders are handled by hand (WhatsApp, calls, Excel): couriers
@@ -11,11 +13,33 @@ We designed an information system and built a working prototype:
 - **Customer:** order with an address check (entrance, floor, landmark, map point), tracking, rating.
 - **Dispatcher:** queue of new orders, recommended courier in one click, late orders.
 - **Courier:** my orders with full address, status buttons with timestamps, "report problem".
-- **Manager:** BI dashboard (8 KPIs) and an AI demand forecast → courier shift plan approved by a human.
+- **Manager:** BI dashboard (6 main KPIs + 2 supporting metrics) and an AI demand forecast → courier shift plan approved by a human.
 
 The data is a **synthetic dataset generated with realistic distributions based on the team's courier experience** (seed = 42).
 
-## Quick start (Windows, PowerShell)
+## Deliverables (where to find each part of the task)
+
+| Task item | File |
+|---|---|
+| **Short report (6–8 pages)** | [report/Jetkiz_Endterm_Report.docx](report/Jetkiz_Endterm_Report.docx) |
+| **Presentation (7 slides)** | [slides/Jetkiz_Endterm_Presentation.pptx](slides/Jetkiz_Endterm_Presentation.pptx) |
+| Part 1 – strategy, Value Chain, Five Forces, 10 requirements | [docs/02_part1_strategy.md](docs/02_part1_strategy.md), [diagrams/value_chain.png](diagrams/value_chain.png) |
+| Part 2 – BPMN AS-IS / TO-BE, IS types, ERD, architecture, plan | [docs/03_part2_design.md](docs/03_part2_design.md), [diagrams/](diagrams/) |
+| Part 3 – **working prototype** | [app/](app/) – run with `start_demo.bat` (see Quick start) |
+| Part 3 – dataset (12,124 orders, 10 tables) | [db/jetkiz.db](db/jetkiz.db), [db/schema.sql](db/schema.sql), [db/generate_data.py](db/generate_data.py) |
+| Part 3 – 10 SQL queries with business questions | [db/queries.sql](db/queries.sql), results: [docs/sql_results.md](docs/sql_results.md) |
+| Part 3 – BI dashboard (screenshots) | [screenshots/10_dashboard.png](screenshots/10_dashboard.png), [docs/04_part3_prototype.md](docs/04_part3_prototype.md) |
+| Part 4 – AI demand forecast (notebook) | [ai/demand_forecasting.ipynb](ai/demand_forecasting.ipynb) |
+| Part 4 – change management and business case | [docs/05_part4_ai_change.md](docs/05_part4_ai_change.md) |
+| References (10 sources, APA 7) | [docs/references.md](docs/references.md) |
+| Contribution statement | [docs/contribution_statement.md](docs/contribution_statement.md) + commit history of this repository |
+| Requirements checklist (task → file) | [docs/00_requirements_checklist.md](docs/00_requirements_checklist.md) |
+
+## Quick start (Windows)
+
+**Easiest way:** double-click `start_demo.bat` (first start installs libraries, 3–5 min). `reset_demo.bat` resets the demo database.
+
+### Manual start (PowerShell)
 
 Python 3.11 or newer is needed.
 
